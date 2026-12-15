@@ -1,0 +1,34 @@
+{
+  "scenarios": [
+    {
+      "id": "breakthrough",
+      "title": "Pawn Breakthrough",
+      "summary": "Three pawns against three, and both kings are too far away. One sacrifice wins.",
+      "fen": "7k/ppp5/8/PPP5/8/8/8/7K w - - 0 1",
+      "goal": "promote",
+      "moves": 7,
+      "difficulty": 2,
+      "tip": "Give up two pawns so the third one gets through. Start in the middle."
+    },
+    {
+      "id": "lucena",
+      "title": "Build the Bridge",
+      "summary": "The most famous rook ending. Your king needs shelter before the pawn can queen.",
+      "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+      "goal": "checkmate",
+      "moves": 35,
+      "difficulty": 3,
+      "tip": "Push the enemy king away with a check, then bring your rook to the fourth rank. It will block the checks when your king steps out."
+    },
+    {
+      "id": "saavedra",
+      "title": "The Saavedra Position",
+      "summary": "A study from 1895 that everyone thought was a draw, until a priest found the win.",
+      "fen": "8/8/1KP5/3r4/8/8/8/k7 w - - 0 1",
+      "goal": "checkmate",
+      "moves": 40,
+      "difficulty": 3,
+      "tip": "Escape the rook checks by walking down the board. A queen isn't always the best promotion: think about stalemate."
+    }
+  ]
+}
